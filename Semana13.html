@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Semana 13</title>
+</head>
+<body>
+
+    <h1>Ejercicio Semana 13</h1>
+
+    <p id="texto">Este es un texto de prueba.</p>
+
+    <button onclick="cambiarColor()">Cambiar color</button>
+
+    <script>
+        function cambiarColor() {
+            var texto = document.getElementById("texto");
+
+            if (texto.style.color == "red") {
+                texto.style.color = "black";
+            } else {
+                texto.style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+</html>
