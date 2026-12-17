@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Validar nombre</title>
+
+    <script>
+        function comprobar() {
+            var nombre = document.getElementById("nombre").value;
+
+            if (nombre == "") {
+                alert("Introduce un nombre");
+            } else {
+                alert("Bienvenido " + nombre);
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Validación de datos</h1>
+
+    <input type="text" id="nombre">
+    <input type="button" value="Comprobar" onclick="comprobar()">
+</body>
+</html>
